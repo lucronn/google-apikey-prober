@@ -1,0 +1,8 @@
+{
+  "name": "Google API Key Prober",
+  "description": "Dashboard to probe a Google API key and identify enabled services and restrictions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

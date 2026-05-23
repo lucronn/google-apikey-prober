@@ -1,0 +1,3039 @@
+[
+  {
+    "id": "geocoding",
+    "name": "Geocoding API",
+    "category": "Maps",
+    "url": "https://maps.googleapis.com/maps/api/geocode/json?latlng=0,0",
+    "method": "GET",
+    "icon": "MapPin"
+  },
+  {
+    "id": "places",
+    "name": "Places API",
+    "category": "Maps",
+    "url": "https://maps.googleapis.com/maps/api/place/findplacefromtext/json?input=Museum&inputtype=textquery",
+    "method": "GET",
+    "icon": "Map"
+  },
+  {
+    "id": "directions",
+    "name": "Directions API",
+    "category": "Maps",
+    "url": "https://maps.googleapis.com/maps/api/directions/json?origin=Seattle&destination=Portland",
+    "method": "GET",
+    "icon": "Route"
+  },
+  {
+    "id": "distance",
+    "name": "Distance Matrix API",
+    "category": "Maps",
+    "url": "https://maps.googleapis.com/maps/api/distancematrix/json?origins=A&destinations=B",
+    "method": "GET",
+    "icon": "Navigation"
+  },
+  {
+    "id": "elevation",
+    "name": "Elevation API",
+    "category": "Maps",
+    "url": "https://maps.googleapis.com/maps/api/elevation/json?locations=39.7391536,-104.9847034",
+    "method": "GET",
+    "icon": "Map"
+  },
+  {
+    "id": "timezone",
+    "name": "Time Zone API",
+    "category": "Maps",
+    "url": "https://maps.googleapis.com/maps/api/timezone/json?location=39.6034810,-119.6822510&timestamp=1331161200",
+    "method": "GET",
+    "icon": "Calendar"
+  },
+  {
+    "id": "roads",
+    "name": "Roads API",
+    "category": "Maps",
+    "url": "https://roads.googleapis.com/v1/snapToRoads?path=-35.27801,149.12958|-35.28032,149.12907",
+    "method": "GET",
+    "icon": "MapPin"
+  },
+  {
+    "id": "streetview",
+    "name": "Street View Static API",
+    "category": "Maps",
+    "url": "https://maps.googleapis.com/maps/api/streetview?size=400x400&location=40.720032,-73.988354",
+    "method": "GET",
+    "icon": "Map"
+  },
+  {
+    "id": "maps_static",
+    "name": "Maps Static API",
+    "category": "Maps",
+    "url": "https://maps.googleapis.com/maps/api/staticmap?center=Brooklyn+Bridge,New+York,NY&zoom=13&size=600x300",
+    "method": "GET",
+    "icon": "Map"
+  },
+  {
+    "id": "maps_embed",
+    "name": "Maps Embed API",
+    "category": "Maps",
+    "url": "https://www.google.com/maps/embed/v1/place?q=Seattle,WA",
+    "method": "GET",
+    "icon": "Route"
+  },
+  {
+    "id": "geolocation",
+    "name": "Geolocation API",
+    "category": "Maps",
+    "url": "https://www.googleapis.com/geolocation/v1/geolocate",
+    "method": "POST",
+    "body": {},
+    "icon": "MapPin"
+  },
+  {
+    "id": "route_optimization",
+    "name": "Route Optimization API",
+    "category": "Maps",
+    "url": "https://routeoptimization.googleapis.com/v1/projects/test/optimizeTours",
+    "method": "POST",
+    "body": {},
+    "icon": "Route"
+  },
+  {
+    "id": "address_validation",
+    "name": "Address Validation API",
+    "category": "Maps",
+    "url": "https://addressvalidation.googleapis.com/v1:validateAddress",
+    "method": "POST",
+    "body": {
+      "address": {
+        "regionCode": "US"
+      }
+    },
+    "icon": "MapPin"
+  },
+  {
+    "id": "solar",
+    "name": "Solar API",
+    "category": "Maps",
+    "url": "https://solar.googleapis.com/v1/dataLayers:get?location.latitude=37.80&location.longitude=-122.42",
+    "method": "GET",
+    "icon": "Map"
+  },
+  {
+    "id": "aerial_view",
+    "name": "Aerial View API",
+    "category": "Maps",
+    "url": "https://aerialview.googleapis.com/v1/videos?address=address",
+    "method": "GET",
+    "icon": "Map"
+  },
+  {
+    "id": "routes_preferred",
+    "name": "Routes API",
+    "category": "Maps",
+    "url": "https://routes.googleapis.com/directions/v2:computeRoutes",
+    "method": "POST",
+    "body": {
+      "origin": {},
+      "destination": {}
+    },
+    "icon": "Route"
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini API",
+    "category": "AI & ML",
+    "url": "https://generativelanguage.googleapis.com/v1beta/models",
+    "method": "GET",
+    "icon": "Bot"
+  },
+  {
+    "id": "vision",
+    "name": "Cloud Vision API",
+    "category": "AI & ML",
+    "url": "https://vision.googleapis.com/v1/images:annotate",
+    "method": "POST",
+    "body": {
+      "requests": [
+        {
+          "image": {
+            "source": {
+              "imageUri": "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png"
+            }
+          },
+          "features": [
+            {
+              "type": "LABEL_DETECTION"
+            }
+          ]
+        }
+      ]
+    },
+    "icon": "Eye"
+  },
+  {
+    "id": "translate",
+    "name": "Cloud Translation API",
+    "category": "AI & ML",
+    "url": "https://translation.googleapis.com/language/translate/v2",
+    "method": "POST",
+    "body": {
+      "q": "hello",
+      "target": "es"
+    },
+    "icon": "Languages"
+  },
+  {
+    "id": "nlp",
+    "name": "Natural Language API",
+    "category": "AI & ML",
+    "url": "https://language.googleapis.com/v1/documents:analyzeEntities",
+    "method": "POST",
+    "body": {
+      "document": {
+        "type": "PLAIN_TEXT",
+        "content": "hello"
+      }
+    },
+    "icon": "BrainCircuit"
+  },
+  {
+    "id": "speech",
+    "name": "Speech-to-Text API",
+    "category": "AI & ML",
+    "url": "https://speech.googleapis.com/v1/speech:recognize",
+    "method": "POST",
+    "body": {},
+    "icon": "Mic"
+  },
+  {
+    "id": "texttospeech",
+    "name": "Text-to-Speech API",
+    "category": "AI & ML",
+    "url": "https://texttospeech.googleapis.com/v1/text:synthesize",
+    "method": "POST",
+    "body": {
+      "input": {
+        "text": "Hello"
+      },
+      "voice": {
+        "languageCode": "en-US"
+      },
+      "audioConfig": {
+        "audioEncoding": "MP3"
+      }
+    },
+    "icon": "Mic"
+  },
+  {
+    "id": "videointelligence",
+    "name": "Video Intelligence API",
+    "category": "AI & ML",
+    "url": "https://videointelligence.googleapis.com/v1/videos:annotate",
+    "method": "POST",
+    "body": {
+      "inputUri": "gs://bucket/video.mp4",
+      "features": [
+        "LABEL_DETECTION"
+      ]
+    },
+    "icon": "Eye"
+  },
+  {
+    "id": "dialogflow",
+    "name": "Dialogflow API",
+    "category": "AI & ML",
+    "url": "https://dialogflow.googleapis.com/v2/projects/test/agent",
+    "method": "GET",
+    "icon": "Bot"
+  },
+  {
+    "id": "vertexai",
+    "name": "Vertex AI API",
+    "category": "AI & ML",
+    "url": "https://us-central1-aiplatform.googleapis.com/v1/projects/test/locations/us-central1/endpoints",
+    "method": "GET",
+    "icon": "BrainCircuit"
+  },
+  {
+    "id": "drive",
+    "name": "Google Drive API",
+    "category": "Workspace",
+    "url": "https://www.googleapis.com/drive/v3/files",
+    "method": "GET",
+    "icon": "HardDrive"
+  },
+  {
+    "id": "sheets",
+    "name": "Google Sheets API",
+    "category": "Workspace",
+    "url": "https://sheets.googleapis.com/v4/spreadsheets/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+    "method": "GET",
+    "icon": "Sheet"
+  },
+  {
+    "id": "calendar",
+    "name": "Google Calendar API",
+    "category": "Workspace",
+    "url": "https://www.googleapis.com/calendar/v3/colors",
+    "method": "GET",
+    "icon": "Calendar"
+  },
+  {
+    "id": "gmail",
+    "name": "Gmail API",
+    "category": "Workspace",
+    "url": "https://gmail.googleapis.com/gmail/v1/users/me/profile",
+    "method": "GET",
+    "icon": "Sheet"
+  },
+  {
+    "id": "docs",
+    "name": "Google Docs API",
+    "category": "Workspace",
+    "url": "https://docs.googleapis.com/v1/documents/195j9eDD3ccgjCG2_7279DnNnzjRj4c9yEwX92kE3w4",
+    "method": "GET",
+    "icon": "Sheet"
+  },
+  {
+    "id": "slides",
+    "name": "Google Slides API",
+    "category": "Workspace",
+    "url": "https://slides.googleapis.com/v1/presentations/1EAYk18WDjIG-zp_0vLm3CsfQh_i8eXc67Jo2O9C6Vuc",
+    "method": "GET",
+    "icon": "Sheet"
+  },
+  {
+    "id": "tasks",
+    "name": "Google Tasks API",
+    "category": "Workspace",
+    "url": "https://tasks.googleapis.com/tasks/v1/users/@me/lists",
+    "method": "GET",
+    "icon": "Calendar"
+  },
+  {
+    "id": "classroom",
+    "name": "Google Classroom API",
+    "category": "Workspace",
+    "url": "https://classroom.googleapis.com/v1/courses",
+    "method": "GET",
+    "icon": "Sheet"
+  },
+  {
+    "id": "keep",
+    "name": "Google Keep API",
+    "category": "Workspace",
+    "url": "https://keep.googleapis.com/v1/notes",
+    "method": "GET",
+    "icon": "Sheet"
+  },
+  {
+    "id": "chat",
+    "name": "Google Chat API",
+    "category": "Workspace",
+    "url": "https://chat.googleapis.com/v1/spaces",
+    "method": "GET",
+    "icon": "Bot"
+  },
+  {
+    "id": "people",
+    "name": "Google People API",
+    "category": "Workspace",
+    "url": "https://people.googleapis.com/v1/people/me",
+    "method": "GET",
+    "icon": "Sheet"
+  },
+  {
+    "id": "youtube",
+    "name": "YouTube Data API v3",
+    "category": "Media & Search",
+    "url": "https://www.googleapis.com/youtube/v3/channels?part=id&mine=true",
+    "method": "GET",
+    "icon": "Youtube"
+  },
+  {
+    "id": "youtube_analytics",
+    "name": "YouTube Analytics API",
+    "category": "Media & Search",
+    "url": "https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=2023-01-01&endDate=2023-12-31&metrics=views",
+    "method": "GET",
+    "icon": "Youtube"
+  },
+  {
+    "id": "youtube_reporting",
+    "name": "YouTube Reporting API",
+    "category": "Media & Search",
+    "url": "https://youtubereporting.googleapis.com/v1/jobs",
+    "method": "GET",
+    "icon": "Youtube"
+  },
+  {
+    "id": "customsearch",
+    "name": "Custom Search API",
+    "category": "Media & Search",
+    "url": "https://www.googleapis.com/customsearch/v1?q=test",
+    "method": "GET",
+    "icon": "Search"
+  },
+  {
+    "id": "books",
+    "name": "Google Books API",
+    "category": "Media & Search",
+    "url": "https://www.googleapis.com/books/v1/volumes?q=quilting",
+    "method": "GET",
+    "icon": "Search"
+  },
+  {
+    "id": "civic",
+    "name": "Google Civic Information API",
+    "category": "Media & Search",
+    "url": "https://www.googleapis.com/civicinfo/v2/representatives?address=NY",
+    "method": "GET",
+    "icon": "Search"
+  },
+  {
+    "id": "kg",
+    "name": "Knowledge Graph Search API",
+    "category": "Media & Search",
+    "url": "https://kgsearch.googleapis.com/v1/entities:search?query=taylor",
+    "method": "GET",
+    "icon": "Search"
+  },
+  {
+    "id": "factcheck",
+    "name": "Fact Check Tools API",
+    "category": "Media & Search",
+    "url": "https://factchecktools.googleapis.com/v1alpha1/claims:search?query=moon",
+    "method": "GET",
+    "icon": "Search"
+  },
+  {
+    "id": "safebrowsing",
+    "name": "Safe Browsing API",
+    "category": "Media & Search",
+    "url": "https://safebrowsing.googleapis.com/v4/threatMatches:find",
+    "method": "POST",
+    "body": {
+      "client": {
+        "clientId": "test",
+        "clientVersion": "1.0"
+      },
+      "threatInfo": {
+        "threatTypes": [
+          "MALWARE"
+        ],
+        "platformTypes": [
+          "ANY_PLATFORM"
+        ],
+        "threatEntryTypes": [
+          "URL"
+        ],
+        "threatEntries": [
+          {
+            "url": "http://example.com"
+          }
+        ]
+      }
+    },
+    "icon": "Search"
+  },
+  {
+    "id": "webfonts",
+    "name": "Google Fonts API",
+    "category": "Media & Search",
+    "url": "https://www.googleapis.com/webfonts/v1/webfonts",
+    "method": "GET",
+    "icon": "Search"
+  },
+  {
+    "id": "firebase",
+    "name": "Firebase Management API",
+    "category": "Cloud & DB",
+    "url": "https://firebase.googleapis.com/v1beta1/projects",
+    "method": "GET",
+    "icon": "HardDrive"
+  },
+  {
+    "id": "firestore",
+    "name": "Cloud Firestore API",
+    "category": "Cloud & DB",
+    "url": "https://firestore.googleapis.com/v1/projects/test/databases/(default)/documents",
+    "method": "GET",
+    "icon": "HardDrive"
+  },
+  {
+    "id": "storage",
+    "name": "Cloud Storage API",
+    "category": "Cloud & DB",
+    "url": "https://storage.googleapis.com/storage/v1/b",
+    "method": "GET",
+    "icon": "HardDrive"
+  },
+  {
+    "id": "pubsub",
+    "name": "Cloud Pub/Sub API",
+    "category": "Cloud & DB",
+    "url": "https://pubsub.googleapis.com/v1/projects/test/topics",
+    "method": "GET",
+    "icon": "HardDrive"
+  },
+  {
+    "id": "compute",
+    "name": "Compute Engine API",
+    "category": "Cloud & DB",
+    "url": "https://compute.googleapis.com/compute/v1/projects/test/zones",
+    "method": "GET",
+    "icon": "HardDrive"
+  },
+  {
+    "id": "run",
+    "name": "Cloud Run Admin API",
+    "category": "Cloud & DB",
+    "url": "https://run.googleapis.com/v1/projects/test/locations",
+    "method": "GET",
+    "icon": "HardDrive"
+  },
+  {
+    "id": "functions",
+    "name": "Cloud Functions API",
+    "category": "Cloud & DB",
+    "url": "https://cloudfunctions.googleapis.com/v1/projects/test/locations",
+    "method": "GET",
+    "icon": "HardDrive"
+  },
+  {
+    "id": "bigquery",
+    "name": "BigQuery API",
+    "category": "Cloud & DB",
+    "url": "https://bigquery.googleapis.com/bigquery/v2/projects/test/datasets",
+    "method": "GET",
+    "icon": "HardDrive"
+  },
+  {
+    "id": "sql",
+    "name": "Cloud SQL Admin API",
+    "category": "Cloud & DB",
+    "url": "https://sqladmin.googleapis.com/v1/projects/test/instances",
+    "method": "GET",
+    "icon": "HardDrive"
+  },
+  {
+    "id": "spanner",
+    "name": "Cloud Spanner API",
+    "category": "Cloud & DB",
+    "url": "https://spanner.googleapis.com/v1/projects/test/instances",
+    "method": "GET",
+    "icon": "HardDrive"
+  },
+  {
+    "id": "redis",
+    "name": "Cloud Memorystore for Redis",
+    "category": "Cloud & DB",
+    "url": "https://redis.googleapis.com/v1/projects/test/locations",
+    "method": "GET",
+    "icon": "HardDrive"
+  },
+  {
+    "id": "analytics",
+    "name": "Google Analytics Reporting API",
+    "category": "Advertising & Analytics",
+    "url": "https://analyticsreporting.googleapis.com/v4/reports:batchGet",
+    "method": "POST",
+    "body": {
+      "reportRequests": []
+    },
+    "icon": "Sheet"
+  },
+  {
+    "id": "analytics_data",
+    "name": "Google Analytics Data API (GA4)",
+    "category": "Advertising & Analytics",
+    "url": "https://analyticsdata.googleapis.com/v1beta/properties:runReport",
+    "method": "POST",
+    "body": {},
+    "icon": "Sheet"
+  },
+  {
+    "id": "analytics_admin",
+    "name": "Google Analytics Admin API",
+    "category": "Advertising & Analytics",
+    "url": "https://analyticsadmin.googleapis.com/v1alpha/accounts",
+    "method": "GET",
+    "icon": "Sheet"
+  },
+  {
+    "id": "adsense",
+    "name": "AdSense Management API",
+    "category": "Advertising & Analytics",
+    "url": "https://adsense.googleapis.com/v2/accounts",
+    "method": "GET",
+    "icon": "Sheet"
+  },
+  {
+    "id": "admob",
+    "name": "AdMob API",
+    "category": "Advertising & Analytics",
+    "url": "https://admob.googleapis.com/v1/accounts",
+    "method": "GET",
+    "icon": "Sheet"
+  },
+  {
+    "id": "googleads",
+    "name": "Google Ads API",
+    "category": "Advertising & Analytics",
+    "url": "https://googleads.googleapis.com/v14/customers/123/googleAds:search",
+    "method": "POST",
+    "body": {
+      "query": "SELECT campaign.id FROM campaign"
+    },
+    "icon": "Search"
+  },
+  {
+    "id": "searchconsole",
+    "name": "Google Search Console API",
+    "category": "Advertising & Analytics",
+    "url": "https://searchconsole.googleapis.com/webmasters/v3/sites",
+    "method": "GET",
+    "icon": "Search"
+  },
+  {
+    "id": "tagmanager",
+    "name": "Google Tag Manager API",
+    "category": "Advertising & Analytics",
+    "url": "https://tagmanager.googleapis.com/tagmanager/v2/accounts",
+    "method": "GET",
+    "icon": "Sheet"
+  },
+  {
+    "id": "identitytoolkit",
+    "name": "Identity Toolkit API",
+    "category": "Identity & Security",
+    "url": "https://identitytoolkit.googleapis.com/v1/accounts:signUp",
+    "method": "POST",
+    "body": {},
+    "icon": "Lock"
+  },
+  {
+    "id": "kms",
+    "name": "Cloud Key Management Service",
+    "category": "Identity & Security",
+    "url": "https://cloudkms.googleapis.com/v1/projects/test/locations",
+    "method": "GET",
+    "icon": "Lock"
+  },
+  {
+    "id": "iap",
+    "name": "Identity-Aware Proxy API",
+    "category": "Identity & Security",
+    "url": "https://iap.googleapis.com/v1/projects/test/iap_web",
+    "method": "GET",
+    "icon": "Lock"
+  },
+  {
+    "id": "oslogin",
+    "name": "Cloud OS Login API",
+    "category": "Identity & Security",
+    "url": "https://oslogin.googleapis.com/v1/users/me/sshPublicKeys",
+    "method": "GET",
+    "icon": "Lock"
+  },
+  {
+    "id": "playdeveloper",
+    "name": "Google Play Developer API",
+    "category": "Miscellaneous",
+    "url": "https://androidpublisher.googleapis.com/androidpublisher/v3/applications/com.test.app/reviews",
+    "method": "GET",
+    "icon": "Bot"
+  },
+  {
+    "id": "fitness",
+    "name": "Google Fit REST API",
+    "category": "Miscellaneous",
+    "url": "https://www.googleapis.com/fitness/v1/users/me/dataSources",
+    "method": "GET",
+    "icon": "Bot"
+  },
+  {
+    "id": "healthcare",
+    "name": "Cloud Healthcare API",
+    "category": "Miscellaneous",
+    "url": "https://healthcare.googleapis.com/v1/projects/test/locations",
+    "method": "GET",
+    "icon": "HardDrive"
+  },
+  {
+    "id": "iot",
+    "name": "Cloud IoT API",
+    "category": "Miscellaneous",
+    "url": "https://cloudiot.googleapis.com/v1/projects/test/locations",
+    "method": "GET",
+    "icon": "HardDrive"
+  },
+  {
+    "id": "cloudbuild",
+    "name": "Cloud Build API",
+    "category": "Miscellaneous",
+    "url": "https://cloudbuild.googleapis.com/v1/projects/test/builds",
+    "method": "GET",
+    "icon": "HardDrive"
+  },
+  {
+    "id": "ai_platform_training_prediction_api_v1",
+    "name": "AI Platform Training & Prediction API v1",
+    "category": "Bulk Scopes",
+    "url": "https://aiplatformtraining&prediction.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "api_gateway_api_v1",
+    "name": "API Gateway API v1",
+    "category": "Bulk Scopes",
+    "url": "https://apigateway.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "api_keys_api_v2",
+    "name": "API Keys API v2",
+    "category": "Bulk Scopes",
+    "url": "https://apikeys.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "api_management_api_v1alpha",
+    "name": "API Management API v1alpha",
+    "category": "Bulk Scopes",
+    "url": "https://apimanagement.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "api_hub_api_v1",
+    "name": "API hub API v1",
+    "category": "Bulk Scopes",
+    "url": "https://apihub.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "access_approval_api_v1",
+    "name": "Access Approval API v1",
+    "category": "Bulk Scopes",
+    "url": "https://accessapproval.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "access_context_manager_api_v1",
+    "name": "Access Context Manager API v1",
+    "category": "Bulk Scopes",
+    "url": "https://accesscontextmanager.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "ad_exchange_buyer_api_ii_v2beta1",
+    "name": "Ad Exchange Buyer API II v2beta1",
+    "category": "Bulk Scopes",
+    "url": "https://adexchangebuyerapiiiv2beta1.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "admob_api_v1",
+    "name": "AdMob API v1",
+    "category": "Bulk Scopes",
+    "url": "https://admob.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "adsense_management_api_v2",
+    "name": "AdSense Management API v2",
+    "category": "Bulk Scopes",
+    "url": "https://adsensemanagement.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "adsense_platform_api_v1",
+    "name": "AdSense Platform API v1",
+    "category": "Bulk Scopes",
+    "url": "https://adsenseplatform.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "adwords_api",
+    "name": "AdWords API",
+    "category": "Bulk Scopes",
+    "url": "https://adwords.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "address_validation_api_v1",
+    "name": "Address Validation API v1",
+    "category": "Bulk Scopes",
+    "url": "https://addressvalidation.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "admin_sdk_api_datatransfer_v1",
+    "name": "Admin SDK API datatransfer_v1",
+    "category": "Bulk Scopes",
+    "url": "https://adminsdkapidatatransfer_v1.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "admin_sdk_api_directory_v1",
+    "name": "Admin SDK API directory_v1",
+    "category": "Bulk Scopes",
+    "url": "https://adminsdkapidirectory_v1.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "admin_sdk_api_reports_v1",
+    "name": "Admin SDK API reports_v1",
+    "category": "Bulk Scopes",
+    "url": "https://adminsdkapireports_v1.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "advisory_notifications_api_v1",
+    "name": "Advisory Notifications API v1",
+    "category": "Bulk Scopes",
+    "url": "https://advisorynotifications.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "agent_platform_api_v1",
+    "name": "Agent Platform API v1",
+    "category": "Bulk Scopes",
+    "url": "https://agentplatform.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "agent_registry_api_v1alpha",
+    "name": "Agent Registry API v1alpha",
+    "category": "Bulk Scopes",
+    "url": "https://agentregistry.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "air_quality_api_v1",
+    "name": "Air Quality API v1",
+    "category": "Bulk Scopes",
+    "url": "https://airquality.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "alloydb_api_v1",
+    "name": "AlloyDB API v1",
+    "category": "Bulk Scopes",
+    "url": "https://alloydb.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "analytics_hub_api_v1",
+    "name": "Analytics Hub API v1",
+    "category": "Bulk Scopes",
+    "url": "https://analyticshub.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "android_management_api_v1",
+    "name": "Android Management API v1",
+    "category": "Bulk Scopes",
+    "url": "https://androidmanagement.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "apigee_api_v1",
+    "name": "Apigee API v1",
+    "category": "Bulk Scopes",
+    "url": "https://apigee.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "apigee_registry_api_v1",
+    "name": "Apigee Registry API v1",
+    "category": "Bulk Scopes",
+    "url": "https://apigeeregistry.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "app_engine_admin_api_v1",
+    "name": "App Engine Admin API v1",
+    "category": "Bulk Scopes",
+    "url": "https://appengineadmin.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "app_hub_api_v1",
+    "name": "App Hub API v1",
+    "category": "Bulk Scopes",
+    "url": "https://apphub.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "app_lifecycle_manager_api_v1",
+    "name": "App Lifecycle Manager API v1",
+    "category": "Bulk Scopes",
+    "url": "https://applifecyclemanager.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "application_integration_api_v1",
+    "name": "Application Integration API v1",
+    "category": "Bulk Scopes",
+    "url": "https://applicationintegration.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "apps_script_api_v1",
+    "name": "Apps Script API v1",
+    "category": "Bulk Scopes",
+    "url": "https://appsscript.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "artifact_registry_api_v1",
+    "name": "Artifact Registry API v1",
+    "category": "Bulk Scopes",
+    "url": "https://artifactregistry.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "assured_workloads_api_v1",
+    "name": "Assured Workloads API v1",
+    "category": "Bulk Scopes",
+    "url": "https://assuredworkloads.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "authorized_buyers_marketplace_api_v1",
+    "name": "Authorized Buyers Marketplace API v1",
+    "category": "Bulk Scopes",
+    "url": "https://authorizedbuyersmarketplace.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "backup_and_dr_service_api_v1",
+    "name": "Backup and DR Service API v1",
+    "category": "Bulk Scopes",
+    "url": "https://backupanddrservice.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "backup_for_gke_api_v1",
+    "name": "Backup for GKE API v1",
+    "category": "Bulk Scopes",
+    "url": "https://backupforgke.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "bare_metal_solution_api_v2",
+    "name": "Bare Metal Solution API v2",
+    "category": "Bulk Scopes",
+    "url": "https://baremetalsolution.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "batch_api_v1",
+    "name": "Batch API v1",
+    "category": "Bulk Scopes",
+    "url": "https://batch.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "beyondcorp_api_v1",
+    "name": "BeyondCorp API v1",
+    "category": "Bulk Scopes",
+    "url": "https://beyondcorp.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "biglake_api_v1",
+    "name": "BigLake API v1",
+    "category": "Bulk Scopes",
+    "url": "https://biglake.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "bigquery_api_v2",
+    "name": "BigQuery API v2",
+    "category": "Bulk Scopes",
+    "url": "https://bigquery.googleapis.com/bigquery/v2/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "bigquery_connection_api_v1",
+    "name": "BigQuery Connection API v1",
+    "category": "Bulk Scopes",
+    "url": "https://bigqueryconnection.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "bigquery_data_policy_api_v2",
+    "name": "BigQuery Data Policy API v2",
+    "category": "Bulk Scopes",
+    "url": "https://bigquerydatapolicy.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "bigquery_data_transfer_api_v1",
+    "name": "BigQuery Data Transfer API v1",
+    "category": "Bulk Scopes",
+    "url": "https://bigquerydatatransfer.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "bigquery_reservation_api_v1",
+    "name": "BigQuery Reservation API v1",
+    "category": "Bulk Scopes",
+    "url": "https://bigqueryreservation.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "binary_authorization_api_v1",
+    "name": "Binary Authorization API v1",
+    "category": "Bulk Scopes",
+    "url": "https://binaryauthorization.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "blockchain_node_engine_api_v1",
+    "name": "Blockchain Node Engine API v1",
+    "category": "Bulk Scopes",
+    "url": "https://blockchainnodeengine.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "blogger_api_v3",
+    "name": "Blogger API v3",
+    "category": "Bulk Scopes",
+    "url": "https://blogger.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "books_api_v1",
+    "name": "Books API v1",
+    "category": "Bulk Scopes",
+    "url": "https://books.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "css_api_v1",
+    "name": "CSS API v1",
+    "category": "Bulk Scopes",
+    "url": "https://css.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "campaign_manager_360_api_v5",
+    "name": "Campaign Manager 360 API v5",
+    "category": "Bulk Scopes",
+    "url": "https://campaignmanager360.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "certificate_authority_api_v1",
+    "name": "Certificate Authority API v1",
+    "category": "Bulk Scopes",
+    "url": "https://certificateauthority.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "certificate_manager_api_v1",
+    "name": "Certificate Manager API v1",
+    "category": "Bulk Scopes",
+    "url": "https://certificatemanager.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "chrome_management_api_v1",
+    "name": "Chrome Management API v1",
+    "category": "Bulk Scopes",
+    "url": "https://chromemanagement.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "chrome_policy_api_v1",
+    "name": "Chrome Policy API v1",
+    "category": "Bulk Scopes",
+    "url": "https://chromepolicy.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "chrome_verified_access_api_v2",
+    "name": "Chrome Verified Access API v2",
+    "category": "Bulk Scopes",
+    "url": "https://chromeverifiedaccess.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "chrome_web_store_api_v2",
+    "name": "Chrome Web Store API v2",
+    "category": "Bulk Scopes",
+    "url": "https://chromewebstore.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_asset_api_v1",
+    "name": "Cloud Asset API v1",
+    "category": "Bulk Scopes",
+    "url": "https://cloudasset.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_bigtable_admin_api_v2",
+    "name": "Cloud Bigtable Admin API v2",
+    "category": "Bulk Scopes",
+    "url": "https://bigtableadmin.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_billing_api_v1",
+    "name": "Cloud Billing API v1",
+    "category": "Bulk Scopes",
+    "url": "https://cloudbilling.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_billing_budget_api_v1",
+    "name": "Cloud Billing Budget API v1",
+    "category": "Bulk Scopes",
+    "url": "https://billingbudget.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_build_api_v2",
+    "name": "Cloud Build API v2",
+    "category": "Bulk Scopes",
+    "url": "https://cloudbuild.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_channel_api_v1",
+    "name": "Cloud Channel API v1",
+    "category": "Bulk Scopes",
+    "url": "https://cloudchannel.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_commerce_partner_procurement_api_v1",
+    "name": "Cloud Commerce Partner Procurement API v1",
+    "category": "Bulk Scopes",
+    "url": "https://commercepartnerprocurement.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_composer_api_v1",
+    "name": "Cloud Composer API v1",
+    "category": "Bulk Scopes",
+    "url": "https://composer.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_controls_partner_api_v1",
+    "name": "Cloud Controls Partner API v1",
+    "category": "Bulk Scopes",
+    "url": "https://cloudcontrolspartner.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_dns_api_v1",
+    "name": "Cloud DNS API v1",
+    "category": "Bulk Scopes",
+    "url": "https://dns.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_data_fusion_api_v1",
+    "name": "Cloud Data Fusion API v1",
+    "category": "Bulk Scopes",
+    "url": "https://datafusion.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_dataplex_api_v1",
+    "name": "Cloud Dataplex API v1",
+    "category": "Bulk Scopes",
+    "url": "https://dataplex.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_dataproc_api_v1",
+    "name": "Cloud Dataproc API v1",
+    "category": "Bulk Scopes",
+    "url": "https://dataproc.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_datastore_api_v1",
+    "name": "Cloud Datastore API v1",
+    "category": "Bulk Scopes",
+    "url": "https://datastore.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_deploy_api_v1",
+    "name": "Cloud Deploy API v1",
+    "category": "Bulk Scopes",
+    "url": "https://clouddeploy.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_deployment_manager_v2_api_v2",
+    "name": "Cloud Deployment Manager V2 API v2",
+    "category": "Bulk Scopes",
+    "url": "https://deploymentmanagerv2.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_document_ai_api_v1",
+    "name": "Cloud Document AI API v1",
+    "category": "Bulk Scopes",
+    "url": "https://documentai.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_domains_api_v1",
+    "name": "Cloud Domains API v1",
+    "category": "Bulk Scopes",
+    "url": "https://domains.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_filestore_api_v1",
+    "name": "Cloud Filestore API v1",
+    "category": "Bulk Scopes",
+    "url": "https://filestore.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_firestore_api_v1",
+    "name": "Cloud Firestore API v1",
+    "category": "Bulk Scopes",
+    "url": "https://firestore.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_functions_api_v2",
+    "name": "Cloud Functions API v2",
+    "category": "Bulk Scopes",
+    "url": "https://cloudfunctions.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_healthcare_api_v1",
+    "name": "Cloud Healthcare API v1",
+    "category": "Bulk Scopes",
+    "url": "https://healthcare.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_ids_api_v1",
+    "name": "Cloud IDS API v1",
+    "category": "Bulk Scopes",
+    "url": "https://ids.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_identity_api_v1",
+    "name": "Cloud Identity API v1",
+    "category": "Bulk Scopes",
+    "url": "https://cloudidentity.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_identity_aware_proxy_api_v1",
+    "name": "Cloud Identity-Aware Proxy API v1",
+    "category": "Bulk Scopes",
+    "url": "https://identity-awareproxy.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_key_management_service_kms_api_v1",
+    "name": "Cloud Key Management Service (KMS) API v1",
+    "category": "Bulk Scopes",
+    "url": "https://keymanagementservice(kms).googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_location_finder_api_v1",
+    "name": "Cloud Location Finder API v1",
+    "category": "Bulk Scopes",
+    "url": "https://cloudlocationfinder.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_logging_api_v2",
+    "name": "Cloud Logging API v2",
+    "category": "Bulk Scopes",
+    "url": "https://logging.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_memorystore_for_memcached_api_v1",
+    "name": "Cloud Memorystore for Memcached API v1",
+    "category": "Bulk Scopes",
+    "url": "https://memorystoreformemcached.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_monitoring_api_v3",
+    "name": "Cloud Monitoring API v3",
+    "category": "Bulk Scopes",
+    "url": "https://monitoring.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_natural_language_api_v2",
+    "name": "Cloud Natural Language API v2",
+    "category": "Bulk Scopes",
+    "url": "https://naturallanguage.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_os_login_api_v1",
+    "name": "Cloud OS Login API v1",
+    "category": "Bulk Scopes",
+    "url": "https://oslogin.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_profiler_api_v2",
+    "name": "Cloud Profiler API v2",
+    "category": "Bulk Scopes",
+    "url": "https://cloudprofiler.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_pub_sub_api_v1",
+    "name": "Cloud Pub/Sub API v1",
+    "category": "Bulk Scopes",
+    "url": "https://pub/sub.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_resource_manager_api_v3",
+    "name": "Cloud Resource Manager API v3",
+    "category": "Bulk Scopes",
+    "url": "https://cloudresourcemanager.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_run_admin_api_v2",
+    "name": "Cloud Run Admin API v2",
+    "category": "Bulk Scopes",
+    "url": "https://runadmin.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_runtime_configuration_api_v1",
+    "name": "Cloud Runtime Configuration API v1",
+    "category": "Bulk Scopes",
+    "url": "https://runtimeconfiguration.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_sql_admin_api_v1",
+    "name": "Cloud SQL Admin API v1",
+    "category": "Bulk Scopes",
+    "url": "https://sqladmin.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_scheduler_api_v1",
+    "name": "Cloud Scheduler API v1",
+    "category": "Bulk Scopes",
+    "url": "https://cloudscheduler.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_search_api_v1",
+    "name": "Cloud Search API v1",
+    "category": "Bulk Scopes",
+    "url": "https://cloudsearch.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_shell_api_v1",
+    "name": "Cloud Shell API v1",
+    "category": "Bulk Scopes",
+    "url": "https://cloudshell.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_spanner_api_v1",
+    "name": "Cloud Spanner API v1",
+    "category": "Bulk Scopes",
+    "url": "https://spanner.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_speech_to_text_api_v1",
+    "name": "Cloud Speech-to-Text API v1",
+    "category": "Bulk Scopes",
+    "url": "https://speech-to-text.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_storage_api_v1",
+    "name": "Cloud Storage API v1",
+    "category": "Bulk Scopes",
+    "url": "https://storage.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_storage_for_firebase_api_v1beta",
+    "name": "Cloud Storage for Firebase API v1beta",
+    "category": "Bulk Scopes",
+    "url": "https://storageforfirebase.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_tpu_api_v2",
+    "name": "Cloud TPU API v2",
+    "category": "Bulk Scopes",
+    "url": "https://tpu.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_talent_solution_api_v4",
+    "name": "Cloud Talent Solution API v4",
+    "category": "Bulk Scopes",
+    "url": "https://talentsolution.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_tasks_api_v2",
+    "name": "Cloud Tasks API v2",
+    "category": "Bulk Scopes",
+    "url": "https://cloudtasks.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_testing_api_v1",
+    "name": "Cloud Testing API v1",
+    "category": "Bulk Scopes",
+    "url": "https://testing.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_text_to_speech_api_v1",
+    "name": "Cloud Text-to-Speech API v1",
+    "category": "Bulk Scopes",
+    "url": "https://text-to-speech.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_tool_results_api_v1beta3",
+    "name": "Cloud Tool Results API v1beta3",
+    "category": "Bulk Scopes",
+    "url": "https://toolresults.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_trace_api_v2",
+    "name": "Cloud Trace API v2",
+    "category": "Bulk Scopes",
+    "url": "https://cloudtrace.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_translation_api_v3",
+    "name": "Cloud Translation API v3",
+    "category": "Bulk Scopes",
+    "url": "https://translation.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_video_intelligence_api_v1",
+    "name": "Cloud Video Intelligence API v1",
+    "category": "Bulk Scopes",
+    "url": "https://videointelligence.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_vision_api_v1",
+    "name": "Cloud Vision API v1",
+    "category": "Bulk Scopes",
+    "url": "https://vision.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cloud_workstations_api_v1",
+    "name": "Cloud Workstations API v1",
+    "category": "Bulk Scopes",
+    "url": "https://workstations.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "cluster_director_api_v1",
+    "name": "Cluster Director API v1",
+    "category": "Bulk Scopes",
+    "url": "https://clusterdirector.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "compute_engine_api_v1",
+    "name": "Compute Engine API v1",
+    "category": "Bulk Scopes",
+    "url": "https://computeengine.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "connectors_api_v2",
+    "name": "Connectors API v2",
+    "category": "Bulk Scopes",
+    "url": "https://connectors.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "contact_center_ai_insights_api_v1",
+    "name": "Contact Center AI Insights API v1",
+    "category": "Bulk Scopes",
+    "url": "https://contactcenteraiinsights.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "contact_center_ai_platform_api_v1alpha1",
+    "name": "Contact Center AI Platform API v1alpha1",
+    "category": "Bulk Scopes",
+    "url": "https://contactcenteraiplatform.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "contacts_v3",
+    "name": "Contacts v3",
+    "category": "Bulk Scopes",
+    "url": "https://contactsv3.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "container_analysis_api_v1",
+    "name": "Container Analysis API v1",
+    "category": "Bulk Scopes",
+    "url": "https://containeranalysis.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "content_api_for_shopping_v2_1",
+    "name": "Content API for Shopping v2.1",
+    "category": "Bulk Scopes",
+    "url": "https://shoppingcontent.googleapis.com/content/v2.1/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "data_labeling_api_v1beta1",
+    "name": "Data Labeling API v1beta1",
+    "category": "Bulk Scopes",
+    "url": "https://datalabeling.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "data_lineage_api_v1",
+    "name": "Data Lineage API v1",
+    "category": "Bulk Scopes",
+    "url": "https://datalineage.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "data_manager_api_v1",
+    "name": "Data Manager API v1",
+    "category": "Bulk Scopes",
+    "url": "https://datamanager.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "data_portability_api_v1",
+    "name": "Data Portability API v1",
+    "category": "Bulk Scopes",
+    "url": "https://dataportability.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "data_pipelines_api_v1",
+    "name": "Data pipelines API v1",
+    "category": "Bulk Scopes",
+    "url": "https://datapipelines.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "database_migration_api_v1",
+    "name": "Database Migration API v1",
+    "category": "Bulk Scopes",
+    "url": "https://databasemigration.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "dataflow_api_v1b3",
+    "name": "Dataflow API v1b3",
+    "category": "Bulk Scopes",
+    "url": "https://dataflow.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "dataform_api_v1",
+    "name": "Dataform API v1",
+    "category": "Bulk Scopes",
+    "url": "https://dataform.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "dataproc_metastore_api_v1",
+    "name": "Dataproc Metastore API v1",
+    "category": "Bulk Scopes",
+    "url": "https://dataprocmetastore.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "datastream_api_v1",
+    "name": "Datastream API v1",
+    "category": "Bulk Scopes",
+    "url": "https://datastream.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "developer_connect_api_v1",
+    "name": "Developer Connect API v1",
+    "category": "Bulk Scopes",
+    "url": "https://developerconnect.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "developer_knowledge_api_v1",
+    "name": "Developer Knowledge API v1",
+    "category": "Bulk Scopes",
+    "url": "https://developerknowledge.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "developer_knowledge_api_v1alpha",
+    "name": "Developer Knowledge API v1alpha",
+    "category": "Bulk Scopes",
+    "url": "https://developerknowledge.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "dialogflow_api_v3",
+    "name": "Dialogflow API v3",
+    "category": "Bulk Scopes",
+    "url": "https://dialogflow.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "discovery_engine_api_v1",
+    "name": "Discovery Engine API v1",
+    "category": "Bulk Scopes",
+    "url": "https://discoveryengine.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "display_video_360_api_v4",
+    "name": "Display & Video 360 API v4",
+    "category": "Bulk Scopes",
+    "url": "https://display&video360.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "document_ai_warehouse_api_v1",
+    "name": "Document AI Warehouse API v1",
+    "category": "Bulk Scopes",
+    "url": "https://documentaiwarehouse.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "doubleclick_bid_manager_api_v2",
+    "name": "DoubleClick Bid Manager API v2",
+    "category": "Bulk Scopes",
+    "url": "https://doubleclickbidmanager.googleapis.com/v2/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "drive_api_v3",
+    "name": "Drive API v3",
+    "category": "Bulk Scopes",
+    "url": "https://www.googleapis.com/drive/v3/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "drive_activity_api_v2",
+    "name": "Drive Activity API v2",
+    "category": "Bulk Scopes",
+    "url": "https://driveactivity.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "drive_labels_api_v2",
+    "name": "Drive Labels API v2",
+    "category": "Bulk Scopes",
+    "url": "https://drivelabels.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "enterprise_license_manager_api_v1",
+    "name": "Enterprise License Manager API v1",
+    "category": "Bulk Scopes",
+    "url": "https://enterpriselicensemanager.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "error_reporting_api_v1beta1",
+    "name": "Error Reporting API v1beta1",
+    "category": "Bulk Scopes",
+    "url": "https://errorreporting.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "essential_contacts_api_v1",
+    "name": "Essential Contacts API v1",
+    "category": "Bulk Scopes",
+    "url": "https://essentialcontacts.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "eventarc_api_v1",
+    "name": "Eventarc API v1",
+    "category": "Bulk Scopes",
+    "url": "https://eventarc.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "fact_check_tools_api_v1alpha1",
+    "name": "Fact Check Tools API v1alpha1",
+    "category": "Bulk Scopes",
+    "url": "https://factchecktools.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "firebase_app_check_api_v1",
+    "name": "Firebase App Check API v1",
+    "category": "Bulk Scopes",
+    "url": "https://firebaseappcheck.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "firebase_app_distribution_api_v1",
+    "name": "Firebase App Distribution API v1",
+    "category": "Bulk Scopes",
+    "url": "https://firebaseappdistribution.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "firebase_app_hosting_api_v1",
+    "name": "Firebase App Hosting API v1",
+    "category": "Bulk Scopes",
+    "url": "https://firebaseapphosting.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "firebase_cloud_messaging_api_v1",
+    "name": "Firebase Cloud Messaging API v1",
+    "category": "Bulk Scopes",
+    "url": "https://firebasecloudmessaging.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "firebase_cloud_messaging_data_api_v1beta1",
+    "name": "Firebase Cloud Messaging Data API v1beta1",
+    "category": "Bulk Scopes",
+    "url": "https://firebasecloudmessagingdata.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "firebase_data_connect_api_v1",
+    "name": "Firebase Data Connect API v1",
+    "category": "Bulk Scopes",
+    "url": "https://firebasedataconnect.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "firebase_dynamic_links_api_v1",
+    "name": "Firebase Dynamic Links API v1",
+    "category": "Bulk Scopes",
+    "url": "https://firebasedynamiclinks.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "firebase_hosting_api_v1",
+    "name": "Firebase Hosting API v1",
+    "category": "Bulk Scopes",
+    "url": "https://firebasehosting.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "firebase_ml_api_v1",
+    "name": "Firebase ML API v1",
+    "category": "Bulk Scopes",
+    "url": "https://firebaseml.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "firebase_management_api_v1beta1",
+    "name": "Firebase Management API v1beta1",
+    "category": "Bulk Scopes",
+    "url": "https://firebasemanagement.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "firebase_realtime_database_management_api_v1beta",
+    "name": "Firebase Realtime Database Management API v1beta",
+    "category": "Bulk Scopes",
+    "url": "https://firebaserealtimedatabasemanagement.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "firebase_rules_api_v1",
+    "name": "Firebase Rules API v1",
+    "category": "Bulk Scopes",
+    "url": "https://firebaserules.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "fitness_api_v1",
+    "name": "Fitness API v1",
+    "category": "Bulk Scopes",
+    "url": "https://fitness.googleapis.com/fitness/v1/users/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "gke_hub_api_v2",
+    "name": "GKE Hub API v2",
+    "category": "Bulk Scopes",
+    "url": "https://gkehub.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "gke_on_prem_api_v1",
+    "name": "GKE On-Prem API v1",
+    "category": "Bulk Scopes",
+    "url": "https://gkeon-prem.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "gemini_enterprise_for_customer_experience_api_v1",
+    "name": "Gemini Enterprise for Customer Experience API v1",
+    "category": "Bulk Scopes",
+    "url": "https://geminienterpriseforcustomerexperience.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "gmail_api_v1",
+    "name": "Gmail API v1",
+    "category": "Bulk Scopes",
+    "url": "https://gmail.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "gmail_inbox_feed",
+    "name": "Gmail Inbox Feed",
+    "category": "Bulk Scopes",
+    "url": "https://gmailinboxfeed.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "gmail_postmaster_tools_api_v2",
+    "name": "Gmail Postmaster Tools API v2",
+    "category": "Bulk Scopes",
+    "url": "https://gmailpostmastertools.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_ad_manager_api",
+    "name": "Google Ad Manager API",
+    "category": "Bulk Scopes",
+    "url": "https://admanager.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_ads_api",
+    "name": "Google Ads API",
+    "category": "Bulk Scopes",
+    "url": "https://ads.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_analytics_api_v3",
+    "name": "Google Analytics API v3",
+    "category": "Bulk Scopes",
+    "url": "https://analytics.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_analytics_admin_api_v1beta",
+    "name": "Google Analytics Admin API v1beta",
+    "category": "Bulk Scopes",
+    "url": "https://analyticsadmin.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_analytics_data_api_v1beta",
+    "name": "Google Analytics Data API v1beta",
+    "category": "Bulk Scopes",
+    "url": "https://analyticsdata.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_calendar_api_v3",
+    "name": "Google Calendar API v3",
+    "category": "Bulk Scopes",
+    "url": "https://calendar.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_chat_api_v1",
+    "name": "Google Chat API v1",
+    "category": "Bulk Scopes",
+    "url": "https://chat.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_classroom_api_v1",
+    "name": "Google Classroom API v1",
+    "category": "Bulk Scopes",
+    "url": "https://classroom.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_cloud_data_catalog_api_v1",
+    "name": "Google Cloud Data Catalog API v1",
+    "category": "Bulk Scopes",
+    "url": "https://clouddatacatalog.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_cloud_memorystore_for_redis_api_v1",
+    "name": "Google Cloud Memorystore for Redis API v1",
+    "category": "Bulk Scopes",
+    "url": "https://cloudmemorystoreforredis.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_cloud_support_api_v2",
+    "name": "Google Cloud Support API v2",
+    "category": "Bulk Scopes",
+    "url": "https://cloudsupport.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_docs_api_v1",
+    "name": "Google Docs API v1",
+    "category": "Bulk Scopes",
+    "url": "https://docs.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_forms_api_v1",
+    "name": "Google Forms API v1",
+    "category": "Bulk Scopes",
+    "url": "https://forms.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_health_api_v4",
+    "name": "Google Health API v4",
+    "category": "Bulk Scopes",
+    "url": "https://health.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_keep_api_v1",
+    "name": "Google Keep API v1",
+    "category": "Bulk Scopes",
+    "url": "https://keep.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_marketing_platform_admin_api_v1alpha",
+    "name": "Google Marketing Platform Admin API v1alpha",
+    "category": "Bulk Scopes",
+    "url": "https://marketingplatformadmin.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_meet_api_v2",
+    "name": "Google Meet API v2",
+    "category": "Bulk Scopes",
+    "url": "https://meet.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_oauth2_api_v2",
+    "name": "Google OAuth2 API v2",
+    "category": "Bulk Scopes",
+    "url": "https://oauth2.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_play_android_developer_api_v3",
+    "name": "Google Play Android Developer API v3",
+    "category": "Bulk Scopes",
+    "url": "https://playandroiddeveloper.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_play_custom_app_publishing_api_v1",
+    "name": "Google Play Custom App Publishing API v1",
+    "category": "Bulk Scopes",
+    "url": "https://playcustomapppublishing.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_play_developer_reporting_api_v1beta1",
+    "name": "Google Play Developer Reporting API v1beta1",
+    "category": "Bulk Scopes",
+    "url": "https://playdeveloperreporting.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_play_emm_api_v1",
+    "name": "Google Play EMM API v1",
+    "category": "Bulk Scopes",
+    "url": "https://playemm.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_play_games_services_api_v1",
+    "name": "Google Play Games Services API v1",
+    "category": "Bulk Scopes",
+    "url": "https://playgamesservices.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_play_games_services_management_api_v1management",
+    "name": "Google Play Games Services Management API v1management",
+    "category": "Bulk Scopes",
+    "url": "https://playgamesservicesmanagement.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_play_games_services_publishing_api_v1configuration",
+    "name": "Google Play Games Services Publishing API v1configuration",
+    "category": "Bulk Scopes",
+    "url": "https://playgamesservicespublishing.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_play_integrity_api_v1",
+    "name": "Google Play Integrity API v1",
+    "category": "Bulk Scopes",
+    "url": "https://playintegrity.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_search_console_api_v1",
+    "name": "Google Search Console API v1",
+    "category": "Bulk Scopes",
+    "url": "https://searchconsole.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_sheets_api_v4",
+    "name": "Google Sheets API v4",
+    "category": "Bulk Scopes",
+    "url": "https://sheets.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_slides_api_v1",
+    "name": "Google Slides API v1",
+    "category": "Bulk Scopes",
+    "url": "https://slides.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_tasks_api_v1",
+    "name": "Google Tasks API v1",
+    "category": "Bulk Scopes",
+    "url": "https://tasks.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_vault_api_v1",
+    "name": "Google Vault API v1",
+    "category": "Bulk Scopes",
+    "url": "https://vault.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_wallet_api_v1",
+    "name": "Google Wallet API v1",
+    "category": "Bulk Scopes",
+    "url": "https://wallet.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_workspace_alert_center_api_v1beta1",
+    "name": "Google Workspace Alert Center API v1beta1",
+    "category": "Bulk Scopes",
+    "url": "https://workspacealertcenter.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_workspace_events_api_v1",
+    "name": "Google Workspace Events API v1",
+    "category": "Bulk Scopes",
+    "url": "https://workspaceevents.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_workspace_marketplace_api_v2",
+    "name": "Google Workspace Marketplace API v2",
+    "category": "Bulk Scopes",
+    "url": "https://workspacemarketplace.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "google_workspace_reseller_api_v1",
+    "name": "Google Workspace Reseller API v1",
+    "category": "Bulk Scopes",
+    "url": "https://workspacereseller.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "groups_migration_api_v1",
+    "name": "Groups Migration API v1",
+    "category": "Bulk Scopes",
+    "url": "https://groupsmigration.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "groups_settings_api_v1",
+    "name": "Groups Settings API v1",
+    "category": "Bulk Scopes",
+    "url": "https://www.googleapis.com/groups/v1/groups/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "homegraph_api_v1",
+    "name": "HomeGraph API v1",
+    "category": "Bulk Scopes",
+    "url": "https://homegraph.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "iam_service_account_credentials_api_v1",
+    "name": "IAM Service Account Credentials API v1",
+    "category": "Bulk Scopes",
+    "url": "https://iamserviceaccountcredentials.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "identity_toolkit_api_v3",
+    "name": "Identity Toolkit API v3",
+    "category": "Bulk Scopes",
+    "url": "https://www.googleapis.com/identitytoolkit/v3/relyingparty/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "identity_and_access_management_iam_api_v2",
+    "name": "Identity and Access Management (IAM) API v2",
+    "category": "Bulk Scopes",
+    "url": "https://identityandaccessmanagement(iam).googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "infrastructure_manager_api_v1",
+    "name": "Infrastructure Manager API v1",
+    "category": "Bulk Scopes",
+    "url": "https://infrastructuremanager.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "kms_inventory_api_v1",
+    "name": "KMS Inventory API v1",
+    "category": "Bulk Scopes",
+    "url": "https://kmsinventory.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "kubernetes_engine_api_v1",
+    "name": "Kubernetes Engine API v1",
+    "category": "Bulk Scopes",
+    "url": "https://kubernetesengine.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "library_agent_api_v1",
+    "name": "Library Agent API v1",
+    "category": "Bulk Scopes",
+    "url": "https://libraryagent.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "local_services_api_v1",
+    "name": "Local Services API v1",
+    "category": "Bulk Scopes",
+    "url": "https://localservices.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "looker_google_cloud_core_api_v1",
+    "name": "Looker (Google Cloud core) API v1",
+    "category": "Bulk Scopes",
+    "url": "https://looker(googlecloudcore).googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "managed_service_for_apache_kafka_api_v1",
+    "name": "Managed Service for Apache Kafka API v1",
+    "category": "Bulk Scopes",
+    "url": "https://managedserviceforapachekafka.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "managed_service_for_microsoft_active_directory_api_v1",
+    "name": "Managed Service for Microsoft Active Directory API v1",
+    "category": "Bulk Scopes",
+    "url": "https://managedserviceformicrosoftactivedirectory.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "manufacturer_center_api_v1",
+    "name": "Manufacturer Center API v1",
+    "category": "Bulk Scopes",
+    "url": "https://manufacturercenter.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "merchant_api_reviews_v1beta",
+    "name": "Merchant API reviews_v1beta",
+    "category": "Bulk Scopes",
+    "url": "https://merchantapireviews_v1beta.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "migration_center_api_v1",
+    "name": "Migration Center API v1",
+    "category": "Bulk Scopes",
+    "url": "https://migrationcenter.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "netapp_api_v1",
+    "name": "NetApp API v1",
+    "category": "Bulk Scopes",
+    "url": "https://netapp.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "network_connectivity_api_v1",
+    "name": "Network Connectivity API v1",
+    "category": "Bulk Scopes",
+    "url": "https://networkconnectivity.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "network_management_api_v1",
+    "name": "Network Management API v1",
+    "category": "Bulk Scopes",
+    "url": "https://networkmanagement.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "network_security_api_v1",
+    "name": "Network Security API v1",
+    "category": "Bulk Scopes",
+    "url": "https://networksecurity.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "network_services_api_v1",
+    "name": "Network Services API v1",
+    "category": "Bulk Scopes",
+    "url": "https://networkservices.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "notebooks_api_v2",
+    "name": "Notebooks API v2",
+    "category": "Bulk Scopes",
+    "url": "https://notebooks.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "os_config_api_v2",
+    "name": "OS Config API v2",
+    "category": "Bulk Scopes",
+    "url": "https://osconfig.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "observability_api_v1",
+    "name": "Observability API v1",
+    "category": "Bulk Scopes",
+    "url": "https://observability.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "on_demand_scanning_api_v1",
+    "name": "On-Demand Scanning API v1",
+    "category": "Bulk Scopes",
+    "url": "https://on-demandscanning.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "oracle_database_google_cloud_api_v1",
+    "name": "Oracle Database@Google Cloud API v1",
+    "category": "Bulk Scopes",
+    "url": "https://oracledatabase@googlecloud.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "organization_policy_api_v2",
+    "name": "Organization Policy API v2",
+    "category": "Bulk Scopes",
+    "url": "https://organizationpolicy.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "pagespeed_insights_api_v5",
+    "name": "PageSpeed Insights API v5",
+    "category": "Bulk Scopes",
+    "url": "https://pagespeedinsights.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "parallelstore_api_v1",
+    "name": "Parallelstore API v1",
+    "category": "Bulk Scopes",
+    "url": "https://parallelstore.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "parameter_manager_api_v1",
+    "name": "Parameter Manager API v1",
+    "category": "Bulk Scopes",
+    "url": "https://parametermanager.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "payments_reseller_subscription_api_v1",
+    "name": "Payments Reseller Subscription API v1",
+    "category": "Bulk Scopes",
+    "url": "https://paymentsresellersubscription.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "people_api_v1",
+    "name": "People API v1",
+    "category": "Bulk Scopes",
+    "url": "https://people.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "picasa_web_v2",
+    "name": "Picasa Web v2",
+    "category": "Bulk Scopes",
+    "url": "https://picasawebv2.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "places_api_new_v1",
+    "name": "Places API (New) v1",
+    "category": "Bulk Scopes",
+    "url": "https://places.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "places_aggregate_api_v1",
+    "name": "Places Aggregate API v1",
+    "category": "Bulk Scopes",
+    "url": "https://placesaggregate.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "policy_analyzer_api_v1",
+    "name": "Policy Analyzer API v1",
+    "category": "Bulk Scopes",
+    "url": "https://policyanalyzer.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "policy_simulator_api_v1",
+    "name": "Policy Simulator API v1",
+    "category": "Bulk Scopes",
+    "url": "https://policysimulator.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "policy_troubleshooter_api_v3",
+    "name": "Policy Troubleshooter API v3",
+    "category": "Bulk Scopes",
+    "url": "https://policytroubleshooter.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "pollen_api_v1",
+    "name": "Pollen API v1",
+    "category": "Bulk Scopes",
+    "url": "https://pollen.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "pub_sub_lite_api_v1",
+    "name": "Pub/Sub Lite API v1",
+    "category": "Bulk Scopes",
+    "url": "https://pub/sublite.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "public_certificate_authority_api_v1",
+    "name": "Public Certificate Authority API v1",
+    "category": "Bulk Scopes",
+    "url": "https://publiccertificateauthority.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "rapid_migration_assessment_api_v1",
+    "name": "Rapid Migration Assessment API v1",
+    "category": "Bulk Scopes",
+    "url": "https://rapidmigrationassessment.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "real_time_bidding_api_v1",
+    "name": "Real-time Bidding API v1",
+    "category": "Bulk Scopes",
+    "url": "https://real-timebidding.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "recommendations_ai_beta_v1beta1",
+    "name": "Recommendations AI (Beta) v1beta1",
+    "category": "Bulk Scopes",
+    "url": "https://recommendationsai(beta)v1beta1.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "recommender_api_v1",
+    "name": "Recommender API v1",
+    "category": "Bulk Scopes",
+    "url": "https://recommender.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "sas_portal_api_testing_v1alpha1",
+    "name": "SAS Portal API (Testing) v1alpha1",
+    "category": "Bulk Scopes",
+    "url": "https://sasportal.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "sas_portal_api_v1alpha1",
+    "name": "SAS Portal API v1alpha1",
+    "category": "Bulk Scopes",
+    "url": "https://sasportal.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "saas_runtime_api_v1beta1",
+    "name": "SaaS Runtime API v1beta1",
+    "category": "Bulk Scopes",
+    "url": "https://saasruntime.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "search_ads_360_api_v2",
+    "name": "Search Ads 360 API v2",
+    "category": "Bulk Scopes",
+    "url": "https://searchads360.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "search_ads_360_reporting_api_v0",
+    "name": "Search Ads 360 Reporting API v0",
+    "category": "Bulk Scopes",
+    "url": "https://searchads360reporting.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "search_ads_360_reporting_api_v23",
+    "name": "Search Ads 360 Reporting API v23",
+    "category": "Bulk Scopes",
+    "url": "https://searchads360reporting.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "secure_source_manager_api_v1",
+    "name": "Secure Source Manager API v1",
+    "category": "Bulk Scopes",
+    "url": "https://securesourcemanager.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "security_command_center_api_v1",
+    "name": "Security Command Center API v1",
+    "category": "Bulk Scopes",
+    "url": "https://securitycommandcenter.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "security_posture_api_v1",
+    "name": "Security Posture API v1",
+    "category": "Bulk Scopes",
+    "url": "https://securityposture.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "sensitive_data_protection_dlp_v2",
+    "name": "Sensitive Data Protection (DLP) v2",
+    "category": "Bulk Scopes",
+    "url": "https://sensitivedataprotection(dlp)v2.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "serverless_vpc_access_api_v1",
+    "name": "Serverless VPC Access API v1",
+    "category": "Bulk Scopes",
+    "url": "https://serverlessvpcaccess.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "service_consumer_management_api_v1",
+    "name": "Service Consumer Management API v1",
+    "category": "Bulk Scopes",
+    "url": "https://serviceconsumermanagement.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "service_control_api_v2",
+    "name": "Service Control API v2",
+    "category": "Bulk Scopes",
+    "url": "https://servicecontrol.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "service_directory_api_v1",
+    "name": "Service Directory API v1",
+    "category": "Bulk Scopes",
+    "url": "https://servicedirectory.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "service_management_api_v1",
+    "name": "Service Management API v1",
+    "category": "Bulk Scopes",
+    "url": "https://servicemanagement.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "service_networking_api_v1",
+    "name": "Service Networking API v1",
+    "category": "Bulk Scopes",
+    "url": "https://servicenetworking.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "service_usage_api_v1",
+    "name": "Service Usage API v1",
+    "category": "Bulk Scopes",
+    "url": "https://serviceusage.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "site_verification_api_v1",
+    "name": "Site Verification API v1",
+    "category": "Bulk Scopes",
+    "url": "https://www.googleapis.com/siteVerification/v1/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "sites_v1_4",
+    "name": "Sites v1.4",
+    "category": "Bulk Scopes",
+    "url": "https://sitesv1.4.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "smart_device_management_api_v1",
+    "name": "Smart Device Management API v1",
+    "category": "Bulk Scopes",
+    "url": "https://smartdevicemanagement.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "solar_api_v1",
+    "name": "Solar API v1",
+    "category": "Bulk Scopes",
+    "url": "https://solar.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "spreadsheets_v3",
+    "name": "Spreadsheets v3",
+    "category": "Bulk Scopes",
+    "url": "https://spreadsheetsv3.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "storage_batch_operations_api_v1",
+    "name": "Storage Batch Operations API v1",
+    "category": "Bulk Scopes",
+    "url": "https://storagebatchoperations.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "storage_transfer_api_v1",
+    "name": "Storage Transfer API v1",
+    "category": "Bulk Scopes",
+    "url": "https://storagetransfer.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "street_view_publish_api_v1",
+    "name": "Street View Publish API v1",
+    "category": "Bulk Scopes",
+    "url": "https://streetviewpublish.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "tag_manager_api_v2",
+    "name": "Tag Manager API v2",
+    "category": "Bulk Scopes",
+    "url": "https://tagmanager.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "threat_intelligence_api_v1beta",
+    "name": "Threat Intelligence API v1beta",
+    "category": "Bulk Scopes",
+    "url": "https://threatintelligence.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "traffic_director_api_v3",
+    "name": "Traffic Director API v3",
+    "category": "Bulk Scopes",
+    "url": "https://trafficdirector.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "transcoder_api_v1",
+    "name": "Transcoder API v1",
+    "category": "Bulk Scopes",
+    "url": "https://transcoder.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "vm_migration_api_v1",
+    "name": "VM Migration API v1",
+    "category": "Bulk Scopes",
+    "url": "https://vmmigration.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "vmware_engine_api_v1",
+    "name": "VMware Engine API v1",
+    "category": "Bulk Scopes",
+    "url": "https://vmwareengine.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "vertex_ai_search_for_commerce_api_v2",
+    "name": "Vertex AI Search for commerce API v2",
+    "category": "Bulk Scopes",
+    "url": "https://vertexaisearchforcommerce.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "web_risk_api_v1",
+    "name": "Web Risk API v1",
+    "category": "Bulk Scopes",
+    "url": "https://webrisk.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "web_search_indexing_api_v3",
+    "name": "Web Search Indexing API v3",
+    "category": "Bulk Scopes",
+    "url": "https://websearchindexing.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "web_security_scanner_api_v1",
+    "name": "Web Security Scanner API v1",
+    "category": "Bulk Scopes",
+    "url": "https://websecurityscanner.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "webmaster_tools_v2",
+    "name": "Webmaster Tools v2",
+    "category": "Bulk Scopes",
+    "url": "https://webmastertoolsv2.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "workflow_executions_api_v1",
+    "name": "Workflow Executions API v1",
+    "category": "Bulk Scopes",
+    "url": "https://workflowexecutions.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "workflows_api_v1",
+    "name": "Workflows API v1",
+    "category": "Bulk Scopes",
+    "url": "https://workflows.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "workload_manager_api_v1",
+    "name": "Workload Manager API v1",
+    "category": "Bulk Scopes",
+    "url": "https://workloadmanager.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "youtube_analytics_api_v2",
+    "name": "YouTube Analytics API v2",
+    "category": "Bulk Scopes",
+    "url": "https://youtubeanalytics.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "youtube_data_api_v3_v3",
+    "name": "YouTube Data API v3 v3",
+    "category": "Bulk Scopes",
+    "url": "https://youtubedata.googleapis.com/v1/dummyEndpoint",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "youtube_reporting_api_v1",
+    "name": "YouTube Reporting API v1",
+    "category": "Bulk Scopes",
+    "url": "https://youtubereporting.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "recaptcha_enterprise_api_v1",
+    "name": "reCAPTCHA Enterprise API v1",
+    "category": "Bulk Scopes",
+    "url": "https://recaptchaenterprise.googleapis.com/testdummyendpointfortoken",
+    "method": "GET",
+    "icon": "Activity"
+  },
+  {
+    "id": "secretmanager_list",
+    "name": "Secret Manager - List Secrets",
+    "category": "Identity & Security",
+    "url": "https://secretmanager.googleapis.com/v1/projects/0/secrets",
+    "method": "GET",
+    "icon": "KeyRound"
+  },
+  {
+    "id": "secretmanager_get",
+    "name": "Secret Manager - Get Secret",
+    "category": "Identity & Security",
+    "url": "https://secretmanager.googleapis.com/v1/projects/0/secrets/test-secret",
+    "method": "GET",
+    "icon": "KeyRound"
+  },
+  {
+    "id": "secretmanager_list_versions",
+    "name": "Secret Manager - List Secret Versions",
+    "category": "Identity & Security",
+    "url": "https://secretmanager.googleapis.com/v1/projects/0/secrets/test-secret/versions",
+    "method": "GET",
+    "icon": "KeyRound"
+  },
+  {
+    "id": "secretmanager_access_version",
+    "name": "Secret Manager - Access Secret Version",
+    "category": "Identity & Security",
+    "url": "https://secretmanager.googleapis.com/v1/projects/0/secrets/test-secret/versions/latest:access",
+    "method": "GET",
+    "icon": "KeyRound"
+  },
+  {
+    "id": "secretmanager_get_iam_policy",
+    "name": "Secret Manager - Get IAM Policy",
+    "category": "Identity & Security",
+    "url": "https://secretmanager.googleapis.com/v1/projects/0/secrets/test-secret:getIamPolicy",
+    "method": "GET",
+    "icon": "KeyRound"
+  }
+]
